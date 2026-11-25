@@ -8339,7 +8339,13 @@ providers:
       location: AWS GovCloud (US-East)
       in_region_mantle: true
       in_region: false
-      geo: false
+      geo: true
+      global: false
+    - region: us-gov-west-1
+      location: AWS GovCloud (US-West)
+      in_region_mantle: false
+      in_region: false
+      geo: true
       global: false
     model_card: model-card-openai-gpt-56-cyber.html
   - name: 'Daybreak Blue: GPT-5.6 Sol'

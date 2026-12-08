@@ -1643,7 +1643,7 @@ providers:
       location: Tokyo
       in_region_mantle: false
       in_region: false
-      geo: false
+      geo: true
       global: true
     - region: ap-northeast-2
       location: Seoul
@@ -1655,7 +1655,7 @@ providers:
       location: Osaka
       in_region_mantle: false
       in_region: false
-      geo: false
+      geo: true
       global: true
     - region: ap-south-1
       location: Mumbai

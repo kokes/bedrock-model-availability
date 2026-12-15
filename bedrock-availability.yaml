@@ -1399,7 +1399,7 @@ providers:
     - region: eu-west-2
       location: London
       in_region_mantle: false
-      in_region: false
+      in_region: true
       geo: true
       global: true
     - region: eu-west-3
@@ -1448,13 +1448,13 @@ providers:
       location: Mumbai
       in_region_mantle: false
       in_region: false
-      geo: false
+      geo: true
       global: true
     - region: ap-south-2
       location: Hyderabad
       in_region_mantle: false
       in_region: false
-      geo: false
+      geo: true
       global: true
     - region: ap-southeast-1
       location: Singapore
@@ -1612,7 +1612,7 @@ providers:
     - region: eu-west-2
       location: London
       in_region_mantle: false
-      in_region: false
+      in_region: true
       geo: true
       global: true
     - region: eu-west-3

@@ -1861,7 +1861,7 @@ providers:
     - region: ap-northeast-2
       location: Seoul
       in_region_mantle: false
-      in_region: false
+      in_region: true
       geo: false
       global: true
     - region: ap-northeast-3
